@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "open",
   "minVersion": "0.0.0",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "zip": "https://raw.githubusercontent.com/artem-aleksandrov/rel-a3f8x2/main/pkg/taptop-editor-0.2.0.zip.b64",
   "sha256": "e17de952019b70bbfa8afc1d2fedf69015a8bbf91ca87240b3ed16761c793433",
-  "notes": null,
+  "notes": "тестовая запись",
   "expiresAt": null,
-  "signature": "ibXRN7gvAMkoiZOL3DiUuceJcNDc+6an/bc//OH8e2tnvFs0DvF/fs6yGpce+mI7TFTbZIWCIn4ECrKGPo0A/Aty658xnuPAC5zlhDjUeWISwRF/LsfI4BSGRlOSuD/L3EA0lAbEMWdQDIGhSunn1HswDyRcsUAi6b6roKvClXwzVxCky4whrb62jkyA2EkwSohSchLmHEf8sdZ78nSEHFmEmLI8MQJa8rm5M8bEF2z9xXOmqM1vHMsonUrkkcY67dbYctcQoCjvJf3yA+opRZGTo4+ZJxX/J4f837BK2qA9D4jvsv4BR+52ePIQVCKuHMw1jS/U+Z+NELKNKvidOA=="
+  "signature": "VwolntDuBKupS+MHecN3Raksf1FzWpGq7OItk1JbsLSs0hvdAHq49sqEySVkr1pFIJ8uSPY+cvHPFbdDQ3RylcFl6gcX9mMRsZct/6fsaB51ZrUCI+NmPY+kldi5tplLDlxmz1OZwbjIHDBGsse8aWyi/+L2svS+uVh/6EaFQmh5g3JtCTI/eeJL0Usp7p+PoN6JA+qi3Sf76/DrCVOGe+31kuXGkmZDHbYG+BhKsgH7PN2XQbmgScQST/yMYNMnMLTLmEy2UG2TeBpXC2ZxWJZnM+S7vBtYOT8EYUyFjMozleIRG9rokm2t5aBhkKzHdo9cvbAc6/EzDM3i4dFVZw=="
 }
